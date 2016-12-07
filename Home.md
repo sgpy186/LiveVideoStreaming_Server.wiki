@@ -35,3 +35,19 @@ BASE_URL: http://54.201.41.40:5000/
 
 3. If status != "stop" then Play on rtmp://54.201.41.40/live/stream_id  
    else  Play on rtmp://54.201.41.40/vod/stream_id.flv  
+
+# Register Phone
+POST BASE_URL/register  
+```json
+{
+	"reg_id": "test"
+}
+```
+
+# Comment
+POST BASE_URL/comment  
+```json
+{
+	"content": "test"
+}
+```
