@@ -48,7 +48,7 @@ POST BASE_URL/register
 POST BASE_URL/comment  
 ```json
 {
-	"content": "test"
+	"content": "test",
         "stream_id": 10  
 }
 ```
