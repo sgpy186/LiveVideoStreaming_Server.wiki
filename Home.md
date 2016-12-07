@@ -49,5 +49,6 @@ POST BASE_URL/comment
 ```json
 {
 	"content": "test"
+        "stream_id": 10  
 }
 ```
