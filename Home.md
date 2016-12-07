@@ -2,7 +2,7 @@ BASE_URL: http://54.201.41.40:5000/
 
 # Publish
 
-1. POST BASE_URL/Basestream
+1. POST BASE_URL/stream
 
    Request body: not required
 
@@ -14,7 +14,7 @@ BASE_URL: http://54.201.41.40:5000/
    }
    ```
 
-2. Publish to rtmp://54.201.41.40/live/<stream_id>
+2. Publish to rtmp://54.201.41.40/live/stream_id
 
 # Play
 
@@ -31,8 +31,7 @@ BASE_URL: http://54.201.41.40:5000/
    }
    ```
 
-2. If cover_ready == 1, get cover on BASE_URL/images/stream_id.jpg
+2. If cover_ready == 1, get cover on BASE_URL/images/stream_id.jpg  
 
-3. If status = stop then Play on rtmp://54.201.41.40/live/stream_id
-   else  Play on rtmp://54.201.41.40/vod/stream_id
- 
+3. If status != "stop" then Play on rtmp://54.201.41.40/live/stream_id  
+   else  Play on rtmp://54.201.41.40/vod/stream_id.flv  
